@@ -1,4 +1,4 @@
-const CACHE = 'batch-logo-v2';
+const CACHE = 'batch-logo-v3';
 const CORE = ['./', './index.html', './v3.js', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
